@@ -1,2 +1,2 @@
 Welcome to the chineseocr wiki!
-When compile darknet, enable CUDA and CUDNN
+When compile darknet, enable CUDA and CUDNN. And use cuda 9.0 cudnn 7.0.5 https://developer.nvidia.com/compute/machine-learning/cudnn/secure/v7.0.5/prod/9.0_20171129/cudnn-9.0-linux-x64-v7
